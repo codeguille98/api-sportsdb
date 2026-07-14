@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TheSportsDB App</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class'
+        }
+    </script>
+</head>
+
+<body class="bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-white min-h-screen">
+
+<header class="bg-blue-600 text-white p-4 shadow-md">
+
+    <div class="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-4">
+
+        <h1 class="text-2xl font-bold">
+            ⚽ Equipos de Fútbol
+        </h1>
+
+        <div class="flex gap-2">
+
+            <button
+                id="themeBtn"
+                class="bg-white text-black px-4 py-2 rounded hover:bg-gray-200"
+            >
+                🌙 Tema
+            </button>
+
+            <button
+                id="viewBtn"
+                class="bg-white text-black px-4 py-2 rounded hover:bg-gray-200"
+            >
+                📋 Vista
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+<nav class="bg-gray-200 dark:bg-gray-800 p-4">
+
+    <div class="max-w-7xl mx-auto flex flex-wrap gap-2">
+
+        <button class="country-btn px-4 py-2 bg-blue-500 text-white rounded" data-country="Spain">
+            España
+        </button>
+
+        <button class="country-btn px-4 py-2 bg-blue-500 text-white rounded" data-country="England">
+            Inglaterra
+        </button>
+
+        <button class="country-btn px-4 py-2 bg-blue-500 text-white rounded" data-country="Italy">
+            Italia
+        </button>
+
+        <button class="country-btn px-4 py-2 bg-blue-500 text-white rounded" data-country="Germany">
+            Alemania
+        </button>
+
+        <button class="country-btn px-4 py-2 bg-blue-500 text-white rounded" data-country="France">
+            Francia
+        </button>
+
+    </div>
+
+</nav>
+
+<main class="max-w-7xl mx-auto p-6">
+
+    <div
+        id="teamsContainer"
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6"
+    >
+    </div>
+
+</main>
+
+<dialog
+    id="teamDialog"
+    class="rounded-lg p-0 w-full max-w-2xl backdrop:bg-black/50"
+>
+
+    <div class="p-6 bg-white text-black">
+
+        <div id="dialogContent"></div>
+
+        <div class="mt-6 text-right">
+
+            <button
+                id="closeDialog"
+                class="bg-red-500 text-white px-4 py-2 rounded"
+            >
+                Cerrar
+            </button>
+
+        </div>
+
+    </div>
+
+</dialog>
+
+<footer class="bg-blue-600 text-white text-center p-4 mt-8">
+    TheSportsDB API
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
